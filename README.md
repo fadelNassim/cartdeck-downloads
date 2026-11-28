@@ -17,4 +17,4 @@ its installed cores (`com.retroarch.QUERY_INSTALLED_CORES`). Nightlies from late
   earlier commit is `2d16d0456071` (03:23 UTC): https://github.com/libretro/RetroArch/tree/2d16d0456071
 - **Authors:** the libretro team — https://www.libretro.com
 - **Check it:** `apksigner verify --print-certs RetroArch_aarch64-2026-11-06.apk` shows the certificate above; the
-  file's SHA-256 is listed in the release.
+  file's SHA-256 is `451a61e02c2d0608e437f0fd83f307a15f982fde2ef2877175c97039615ef3fa`.
